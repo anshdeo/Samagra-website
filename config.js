@@ -192,11 +192,10 @@ window.SITE_CONFIG = {
       {
         name: "Adv. Avdhesh Kumar Dubey",
         role: "Advocate, Supreme Court",
-        years: "15+ years",
-        bio: "Practising advocate before the Supreme Court of India and the night courts, with 15+ years in corporate and family law. Chambers in Mumbai, Delhi, and at the Supreme Court give Samagra direct litigation capability — for POSH and labour matters that move beyond internal resolution into contested proceedings.",
+        years: "22+ years",
+        bio: "Practising advocate before the Supreme Court of India and the High Court of Mumbai, with 22+ years in corporate and family law. Chambers in Mumbai, Delhi, and at the Supreme Court give Samagra direct litigation capability — for POSH and labour matters that move beyond internal resolution into contested proceedings.",
         expertise: [
           "Supreme Court Litigation",
-          "Night Court Practice",
           "Corporate Law Advisory & Disputes",
           "Client Representation in Contested Proceedings",
           "Family Law Matters",
