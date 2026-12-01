@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
     short: "Samagra",
     full: " Workplace Advisory",         // shown after "Samagra" on wide screens
     fullName: "Samagra Workplace Advisory",
-    email: "hello@samagraworkplaceadvisory.com",
+    email: "chandradeo@samagraworkplace.in",
     ctaLabel: "Get in Touch"             // the button in the top-right + hero
   },
 
