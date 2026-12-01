@@ -250,7 +250,8 @@ window.SITE_CONFIG = {
     intro: "A compliance question, a POSH case, an HR knot to untangle — send it over and the right expert gets back to you.",
     emailLabel: "Email",
     officeLabel: "Office",
-    officeValue: "Borivali (West), Mumbai — 400092",
+    officeValue: "1-C 603, Surbhi Complex, MG Cross Road Number 1, Kandivali (West), Mumbai — 400067",
+    
     // Paste your Formspree form URL here once you have one.
     formAction: "https://formspree.io/f/REPLACE_THIS",
     fields: {
